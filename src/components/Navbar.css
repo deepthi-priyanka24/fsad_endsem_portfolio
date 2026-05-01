@@ -1,0 +1,17 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #222;
+  color: white;
+}
+
+.nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: #00adb5;
+}
